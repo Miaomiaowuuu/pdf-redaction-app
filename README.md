@@ -99,9 +99,7 @@ const p2 = /\b([A-Z][a-z]+(?:[\-'][A-Z][a-z]*)*),\s+([A-Z][a-z]+(?:[\-'][A-Z][a-
 
 ## Screenshot
 
-Add your screenshot or screen recording here once you have one available.
-
-![Screenshot placeholder](./screenshot-placeholder.png)
+public/sceenshot.png
 
 ## Known Limitations
 
@@ -118,7 +116,5 @@ Add your screenshot or screen recording here once you have one available.
 - `src/utils/entityExtraction.js` — date and name extraction patterns
 - `src/utils/colors.js` — highlight colors for names and dates
 
-## Notes
-
-- If you want to add a screenshot manually, replace the placeholder with your own image file and update the markdown link.
-- For better extraction coverage, the regex and NLP logic in `src/utils/entityExtraction.js` can be extended with more patterns or custom domain-specific rules.
+## AI Assistance
+This project was developed with the assistance of AI tools, including GitHub Copilot, ChatGPT, and Grok, to support code implementation, documentation, and overall refinement.
