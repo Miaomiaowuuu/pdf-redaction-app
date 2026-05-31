@@ -99,7 +99,8 @@ const p2 = /\b([A-Z][a-z]+(?:[\-'][A-Z][a-z]*)*),\s+([A-Z][a-z]+(?:[\-'][A-Z][a-
 
 ## Screenshot
 
-public/sceenshot.png
+public/sceenshot.png 
+https://github.com/Miaomiaowuuu/pdf-redaction-app/blob/8f1f9967773184bfbadd001548a26558b35b3d52/public/sceenshot.png
 
 ## Known Limitations
 
