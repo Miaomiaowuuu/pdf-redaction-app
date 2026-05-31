@@ -1,0 +1,138 @@
+.centre-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #ddd;
+  background-color: #f9f9f9;
+}
+
+.upload-area {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.upload-label {
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.upload-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 60px;
+  border: 2px dashed #007bff;
+  border-radius: 8px;
+  background-color: #e7f3ff;
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.upload-label:hover .upload-box {
+  background-color: #cce5ff;
+  border-color: #0056b3;
+}
+
+.upload-icon {
+  font-size: 48px;
+}
+
+.upload-text {
+  font-size: 16px;
+  color: #333;
+  font-weight: 500;
+}
+
+.pdf-toolbar {
+  padding: 12px 16px;
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+
+.re-upload-btn {
+  cursor: pointer;
+  padding: 6px 12px;
+  background-color: #007bff;
+  color: white;
+  border-radius: 4px;
+  font-size: 12px;
+  transition: background-color 0.2s ease;
+}
+
+.re-upload-btn:hover {
+  background-color: #0056b3;
+}
+
+.pdf-viewer {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  overflow: auto;
+  padding: 20px;
+  background-color: #e8e8e8;
+  padding-top: 10px;
+}
+
+.pdf-canvas {
+  display: block;
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border-radius: 2px;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Canvas wrapper for proper positioning */
+.canvas-wrapper {
+  position: relative;
+  display: inline-block;
+  width: fit-content;
+  height: fit-content;
+}
+
+/* Highlight overlay - positioned absolutely over canvas */
+.highlight-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* Individual highlight box */
+.highlight-box {
+  position: absolute;
+  pointer-events: none;
+  border-radius: 2px;
+  transition: all 0.15s ease;
+}
+
+.highlight-box:hover {
+  opacity: 0.7 !important;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.25);
+}
+
+/* Debug information bar */
+.debug-info {
+  padding: 8px 16px;
+  background-color: #f0f0f0;
+  border-bottom: 1px solid #ddd;
+  font-size: 12px;
+  color: #666;
+  font-family: 'Courier New', monospace;
+}
